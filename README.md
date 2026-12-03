@@ -31,10 +31,6 @@ The inherited processed SEC-derived research panel has been reported as containi
 
 **Important:** This initial published checkpoint is only a *subset* of recovered work. Do not claim all prior phase ZIPs, research figures, or raw source datasets are uploaded until they are independently verified in the repository.
 
-## Research publication
-
-Target date: **November 14, 2026**, contingent on validation. The defensible current manuscript path is exploratory and falsification-focused. The project is independent of GIG Quant Terminal and all other projects.
-
 ## Data and licensing
 
 Review the SEC, Nasdaq, NYSE and third-party data-use terms before redistributing any original archives. Source files may be documented by hashes and acquisition instructions rather than republished. Code and manuscript remain without an explicit reuse license until their rights and attribution are reviewed.
