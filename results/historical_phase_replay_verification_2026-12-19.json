@@ -1,0 +1,55 @@
+{
+  "python": "3.12.16",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "new_reconstruction_repeat_sha256": "930b307dc5b972874295a17d9e89c9d98bbee1507400bc28cdb12063f99ba070",
+  "phase131_original_rerun_byte_identical": true,
+  "recovered_nasdaq_report_excluded": {
+    "sha256": "844f0b46fc7aa9b735aa8c033c3f97fffe85b9507bb26b6f64b40597afef8b99",
+    "evaluation_period": 202609,
+    "reason": "wrong year; cannot validate September 2025 prices"
+  },
+  "phase63": {
+    "archive_sha256": "e24b9287415fbd14ad91e3e6a9e9a899cb09cd559ac6d2985b2a4713e9cc1ded",
+    "tests_passed": 16,
+    "csv_files": {
+      "monthly_boundary_steps.csv": {
+        "rows": 240,
+        "bytes_identical": true,
+        "sha256": "22eab8212fbc1e5de19beb47916ba08108d2d4cd28687c30e682f1056b594214"
+      },
+      "monthly_boundary_falsification.csv": {
+        "rows": 60,
+        "bytes_identical": true,
+        "sha256": "06fe2dfc8e6a5d42fff8b4a87a1c60478259626ac0990231d0afb1b1e83a8334"
+      },
+      "daily_common_cohort_gaps.csv": {
+        "rows": 2910,
+        "bytes_identical": true,
+        "sha256": "cdb57e8f21c2acd28e64a8a8b9cd9f8e68dbe6db48f67fc1944420988fce87d7"
+      }
+    }
+  },
+  "phase64": {
+    "archive_sha256": "61fa053686539c420c14e648494e96b5febf43e8e89fee5e04b4a9f5929985ed",
+    "tests_passed": 15,
+    "csv_files": {
+      "leave_one_group_out.csv": {
+        "rows": 3000,
+        "bytes_identical": true,
+        "sha256": "8dc2acba923e7bb874ca17fdfce4e11a7e3aa60a57679dc3b5b841c10bd74709"
+      },
+      "venue_influence_summary.csv": {
+        "rows": 60,
+        "bytes_identical": true,
+        "sha256": "ab2317fa8070e6f8898550a843d5d18a4f179710173a8bf199897a9976316b63"
+      },
+      "group_contributions.csv": {
+        "rows": 3000,
+        "bytes_identical": true,
+        "sha256": "a30b51cb04d6e3b52c0a9bc3ef63f0a6fd97eebc24ef1b25138dfef97d3d8a87"
+      }
+    }
+  }
+}
